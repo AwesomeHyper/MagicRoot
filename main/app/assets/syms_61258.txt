@@ -54,6 +54,7 @@ abort_creds 0xffffffc080058e90
 alloc_uid 0xffffffc08046e8d8
 alt_cb_patch_nops 0xffffffc08126bae8
 anon_inode_create_getfile 0xffffffc080702fe0
+anon_inode_getfd 0xffffffc080703004
 anon_inode_getfile 0xffffffc08014565c
 arm64_use_ng_mappings 0xffffffc08254af8c
 audit_log_end 0xffffffc080545eb8
@@ -116,6 +117,7 @@ free_pages 0xffffffc080172840
 free_uid 0xffffffc0802bdba8
 fsnotify_add_mark 0xffffffc0807002d4
 fsnotify_alloc_group 0xffffffc0806ff4dc
+fsnotify_destroy_group 0xffffffc0806ff1c8
 fsnotify_destroy_mark 0xffffffc080358890
 fsnotify_init_mark 0xffffffc0807007c4
 fsnotify_put_group 0xffffffc0806ff2d0
@@ -182,6 +184,7 @@ mntns_operations 0xffffffc0812fc168
 module_put 0xffffffc08019f18c
 mutex_lock 0xffffffc081271b88
 mutex_lock_interruptible 0xffffffc081272290
+mutex_trylock 0xffffffc08127219c
 mutex_unlock 0xffffffc081271c78
 noop_llseek 0xffffffc0806be388
 ns_get_path 0xffffffc0802edb50
